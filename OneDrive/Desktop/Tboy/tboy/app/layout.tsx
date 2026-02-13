@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Antony Portfolio",
-  description: "This is my Portfolio",
+  title: "Anthony Portfolio",
+  description: "Junior Web Developer specializing in React, Next.js and modern frontend development.",
 };
 
 export default function RootLayout({
